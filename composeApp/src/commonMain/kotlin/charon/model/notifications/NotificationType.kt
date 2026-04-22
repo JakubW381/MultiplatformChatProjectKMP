@@ -1,0 +1,13 @@
+package charon.model.notifications
+
+enum class NotificationType {
+    SIGNATURE_ASK,
+    SIGNATURE_ACCEPT,
+    SIGNATURE_REJECT,
+    FRIEND_REMOVAL,
+    FRIEND_INVITE_ACCEPT,
+    FRINED_INVITE_REJECT,
+    SYSTEM_NOTIFICATION,
+    LEFT_FROM_GROUPCHAT,
+    JOINED_GROUPCHAT
+}
